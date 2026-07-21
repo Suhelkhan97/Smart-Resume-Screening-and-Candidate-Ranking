@@ -1,0 +1,37 @@
+SUHEL KHAN
+
+Email: suhelkhan@example.com
+Phone: +91 6398053082
+
+CAREER OBJECTIVE
+Motivated Computer Science & Engineering student passionate about Generative Artificial Intelligence, Machine Learning, and Software Development.
+
+EDUCATION
+B.Tech in Computer Science & Engineering
+Dr. A.P.J. Abdul Kalam Technical University (AKTU)
+
+SKILLS
+- Python
+- Java
+- Flask
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Git
+- Machine Learning
+- Deep Learning
+- TensorFlow
+
+PROJECT
+
+1. AIResume - Smart Resume Screening & Candidate Ranking Tool
+Developing an AI system to parse resumes, extract skills, compare them with Job Descriptions, and rank candidates.
+
+CERTIFICATIONS
+- AI Internship
+- Python Programming
+
+LANGUAGES
+English
+Hindi
